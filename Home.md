@@ -3,7 +3,7 @@
 Étant dans un centre de formation, j'avais souhaité mettre en place l'application _**[Auto-Multiple-Choice](https://www.auto-multiple-choice.net)**_ en 2015, afin de réaliser des QCM.
 Cependant, bon nombre de mes camarades formateurs ne sont pas attirés par la réalisation du code _LaTeX_ !
 
-Donc, ayant un passé de développeur Web, je me suis mis à réaliser une application PHP qui a pour but de proposer une interface un peu plus conviviale aux utilisateurs qu'un code _LaTeX_ brute. Au final, à la suite d'un processus allant d'un profil _rédacteur_ au _valideur_, le formulaire peut être exporté au format _LaTeX_, prêt à être injecté directement dans _**Auto-Multiple-Choice**_.
+Donc, ayant un passé de développeur Web, je me suis mis à réaliser une application PHP qui a pour but de proposer une interface un peu plus conviviale aux utilisateurs qu'un code _LaTeX_ brut. Au final, à la suite d'un processus allant d'un profil _rédacteur_ au _valideur_, le formulaire peut être exporté au format _LaTeX_, prêt à être injecté directement dans _**Auto-Multiple-Choice**_.
 
 Bien entendu, toutes les options que proposent _LaTeX_ ne sont pas encore réalisées...
 En effet, je n'ai pas encore géré l'insertion d'images ou les formules mathématiques, par exemple !
